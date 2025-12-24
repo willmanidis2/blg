@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type the Odyssey - Homer Typing Trainer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Type the Odyssey</h1>
+            <div class="controls">
+                <select id="translation-select" class="control-select">
+                    <option value="butler">Samuel Butler (1900)</option>
+                    <option value="pope">Alexander Pope (Coming Soon)</option>
+                </select>
+                <select id="book-select" class="control-select">
+                    <option value="">Select a Book...</option>
+                </select>
+                <button id="reset-btn" class="control-btn">Reset Progress</button>
+            </div>
+        </header>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-label">WPM:</span>
+                <span id="wpm" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Accuracy:</span>
+                <span id="accuracy" class="stat-value">100%</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Errors:</span>
+                <span id="errors" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Progress:</span>
+                <span id="progress" class="stat-value">0%</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Time:</span>
+                <span id="timer" class="stat-value">0:00</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="split-screen">
+                <div class="source-panel">
+                    <h2>Source Text</h2>
+                    <div id="source-text" class="text-display"></div>
+                </div>
+
+                <div class="typing-panel">
+                    <h2>Type Here</h2>
+                    <div id="typed-text" class="text-display"></div>
+                    <textarea
+                        id="typing-input"
+                        class="typing-input"
+                        placeholder="Select a book to begin typing..."
+                        spellcheck="false"
+                    ></textarea>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Text: Homer's <em>The Odyssey</em>, translated by Samuel Butler (1900) - Public Domain</p>
+        </footer>
+    </div>
+
+    <script src="odyssey-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
